@@ -38,6 +38,13 @@ aidl_interface {
                 "android.hardware.graphics.common-V6",
             ],
         },
+        {
+            version: "5",
+            imports: [
+                "android.hardware.graphics.composer3-V4",
+                "android.hardware.graphics.common-V6",
+            ],
+        },
 
     ],
 

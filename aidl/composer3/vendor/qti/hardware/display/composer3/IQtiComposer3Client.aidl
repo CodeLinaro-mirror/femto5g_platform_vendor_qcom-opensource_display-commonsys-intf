@@ -9,6 +9,7 @@ import android.hardware.graphics.composer3.DisplayCommand;
 import vendor.qti.hardware.display.composer3.QtiDisplayCommand;
 import vendor.qti.hardware.display.composer3.QtiDrawMethod;
 import vendor.qti.hardware.display.composer3.QtiDisplayDeviceConfig;
+import vendor.qti.hardware.display.composer3.QtiDisplayViewMode;
 
 
 @VintfStability
@@ -30,4 +31,9 @@ interface IQtiComposer3Client {
      * Sets Display Device Config for this display.
      */
     void qtiSetDisplayDeviceConfig(long display, in QtiDisplayDeviceConfig displayDeviceConfig);
+
+    /**
+     * Get Display View Mode
+     */
+    vendor.qti.hardware.display.composer3.QtiDisplayViewMode qtiGetDisplayViewMode(long display);
 }

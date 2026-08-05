@@ -35,6 +35,8 @@ parcelable QtiDisplayDeviceConfig
 {
     QtiDisplayProjectionMatrix[2] projectionMatrix;
     float[256] gamma;
+    /** @deprecated Field 'rotation' is obsolete. Do not use. */
     QtiLayerOrientation[2] rotation;
+    /** @deprecated Field 'calibrationFileStr' is obsolete. Do not use. */
     char[512] calibrationFileStr;
 }

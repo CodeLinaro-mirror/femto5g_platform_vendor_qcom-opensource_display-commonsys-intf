@@ -12,7 +12,7 @@ package vendor.qti.hardware.display.composer3;
   angleUp is the angle of the top part of the field of view.
   angleDown is the angle of the bottom part of the field of view.
 
-  angles must be specified in radians
+  angles must be specified in degree
 */
 @VintfStability
 parcelable QtiLayerFrustum

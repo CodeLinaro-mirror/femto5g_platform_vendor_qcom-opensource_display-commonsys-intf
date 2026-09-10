@@ -63,6 +63,13 @@ qti_composer_aidl_interface {
                         "android.hardware.graphics.common-V7",
                     ],
                 },
+                {
+                    version: "6",
+                    imports: [
+                        "android.hardware.graphics.composer3-V4",
+                        "android.hardware.graphics.common-V6",
+                    ],
+                },
             ],
 
             conditions_default: {
@@ -97,10 +104,17 @@ qti_composer_aidl_interface {
                             "android.hardware.graphics.common-V6",
                         ],
                     },
+                    {
+                        version: "6",
+                        imports: [
+                            "android.hardware.graphics.composer3-V4",
+                            "android.hardware.graphics.common-V6",
+                        ],
+                    },
                 ],
             },
         },
     },
     owner: "qti",
-    frozen: false,
+    frozen: true,
 }

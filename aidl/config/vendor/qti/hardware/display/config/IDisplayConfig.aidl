@@ -758,4 +758,15 @@ interface IDisplayConfig {
      * @return error is NONE upon success
      */
     void setVirtualDispType(in VirtualDispType type);
+
+    /**
+     * @brief Update the Dynamic CAC V2 polynomial coefficients JSON file path
+     * HAL will reload the polynomial coefficients from the provided path.
+     *
+     * @param dispId display ID
+     * @param polynomialJsonPath fully qualified polynomial coefficients JSON file path
+     *
+     * @return error is NONE upon success
+     */
+    void updateDynamicCacV2Polynomials(in int dispId, in String polynomialJsonPath);
 }

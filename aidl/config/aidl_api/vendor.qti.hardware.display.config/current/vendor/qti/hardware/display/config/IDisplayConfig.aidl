@@ -128,4 +128,5 @@ interface IDisplayConfig {
   void setHDRCapabilities(in vendor.qti.hardware.display.config.DisplayType dpy, in vendor.qti.hardware.display.config.HDRCapsParams caps);
   void configureDynamicCacV2(in int dispId, in vendor.qti.hardware.display.config.DynamicCacV2Config config, in boolean enable);
   void setVirtualDispType(in vendor.qti.hardware.display.config.VirtualDispType type);
+  void updateDynamicCacV2Polynomials(in int dispId, in String polynomialJsonPath);
 }

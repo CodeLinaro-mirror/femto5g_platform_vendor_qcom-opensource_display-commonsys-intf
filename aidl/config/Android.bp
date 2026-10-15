@@ -92,6 +92,10 @@ aidl_interface {
             version: "18",
             imports: ["android.hardware.common-V2"],
         },
+        {
+            version: "19",
+            imports: ["android.hardware.common-V2"],
+        },
 
     ],
     frozen: true,

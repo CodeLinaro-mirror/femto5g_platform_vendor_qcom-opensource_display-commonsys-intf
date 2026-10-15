@@ -40,5 +40,6 @@ PRODUCT_PACKAGES += vendor.qti.hardware.display.allocator@1.0.vendor \
                     vendor.qti.hardware.display.config-V16-ndk.vendor \
                     vendor.qti.hardware.display.config-V17-ndk.vendor \
                     vendor.qti.hardware.display.config-V18-ndk.vendor \
+                    vendor.qti.hardware.display.config-V19-ndk.vendor \
                     vendor.qti.hardware.display.composer3-V1-ndk.vendor \
                     vendor.qti.hardware.display.composer3-V2-ndk.vendor

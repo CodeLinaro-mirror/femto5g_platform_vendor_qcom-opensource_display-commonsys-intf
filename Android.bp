@@ -1,6 +1,13 @@
 cc_library_headers {
     name: "display_intf_headers",
     vendor_available: true,
+    min_sdk_version: "34",
+    apex_available: [
+        "//apex_available:platform",
+        "com.qcom.display_safety.har",
+        "com.google.display_safety.har",
+        "com.google.display_safety.har.update",
+    ],
     export_include_dirs: [
         "gralloc",
         "include",

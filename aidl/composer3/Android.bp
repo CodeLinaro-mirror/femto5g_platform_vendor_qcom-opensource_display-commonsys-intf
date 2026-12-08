@@ -1,4 +1,15 @@
-aidl_interface {
+soong_config_module_type {
+    name: "qti_composer_aidl_interface",
+    module_type: "aidl_interface",
+    config_namespace: "qtidisplaycommonsys",
+    bool_variables: ["mxr_enabled"],
+    properties: [
+        "imports",
+        "versions_with_info",
+    ],
+}
+
+qti_composer_aidl_interface {
     name: "vendor.qti.hardware.display.composer3",
     vendor_available: true,
     srcs: [
@@ -14,33 +25,96 @@ aidl_interface {
         },
     },
 
-    imports: [
-        "android.hardware.graphics.composer3-V4",
-        "android.hardware.graphics.common-V6",
-    ],
-    versions_with_info: [
-        {
-            version: "1",
-            imports: ["android.hardware.graphics.composer3-V4"],
-        },
-        {
-            version: "2",
-            imports: ["android.hardware.graphics.composer3-V2"],
-        },
-        {
-            version: "3",
-            imports: ["android.hardware.graphics.composer3-V3"],
-        },
-        {
-            version: "4",
+    // We leave the top-level imports and versions_with_info empty
+    // to ensure they are fully driven by the mxr_enabled flag.
+    imports: [],
+
+    soong_config_variables: {
+        mxr_enabled: {
+            // --- SETTINGS FOR MXR ENABLED (Graphics V7) ---
             imports: [
                 "android.hardware.graphics.composer3-V4",
-                "android.hardware.graphics.common-V6",
+                "android.hardware.graphics.common-V7",
             ],
+            versions_with_info: [
+                {
+                    version: "1",
+                    imports: ["android.hardware.graphics.composer3-V4"],
+                },
+                {
+                    version: "2",
+                    imports: ["android.hardware.graphics.composer3-V2"],
+                },
+                {
+                    version: "3",
+                    imports: ["android.hardware.graphics.composer3-V3"],
+                },
+                {
+                    version: "4",
+                    imports: [
+                        "android.hardware.graphics.composer3-V4",
+                        "android.hardware.graphics.common-V7",
+                    ],
+                },
+                {
+                    version: "5",
+                    imports: [
+                        "android.hardware.graphics.composer3-V4",
+                        "android.hardware.graphics.common-V7",
+                    ],
+                },
+                {
+                    version: "6",
+                    imports: [
+                        "android.hardware.graphics.composer3-V4",
+                        "android.hardware.graphics.common-V7",
+                    ],
+                },
+            ],
+
+            conditions_default: {
+                imports: [
+                    "android.hardware.graphics.composer3-V4",
+                    "android.hardware.graphics.common-V6",
+                ],
+                versions_with_info: [
+                    {
+                        version: "1",
+                        imports: ["android.hardware.graphics.composer3-V4"],
+                    },
+                    {
+                        version: "2",
+                        imports: ["android.hardware.graphics.composer3-V2"],
+                    },
+                    {
+                        version: "3",
+                        imports: ["android.hardware.graphics.composer3-V3"],
+                    },
+                    {
+                        version: "4",
+                        imports: [
+                            "android.hardware.graphics.composer3-V4",
+                            "android.hardware.graphics.common-V6",
+                        ],
+                    },
+                    {
+                        version: "5",
+                        imports: [
+                            "android.hardware.graphics.composer3-V4",
+                            "android.hardware.graphics.common-V6",
+                        ],
+                    },
+                    {
+                        version: "6",
+                        imports: [
+                            "android.hardware.graphics.composer3-V4",
+                            "android.hardware.graphics.common-V6",
+                        ],
+                    },
+                ],
+            },
         },
-
-    ],
-
+    },
     owner: "qti",
     frozen: true,
 }
